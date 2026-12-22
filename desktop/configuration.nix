@@ -1,8 +1,3 @@
-/*
-sudo nix-channel --add https://nixos.org/channels/nixos-unstable nixos
-sudo nixos-rebuild switch --upgrade
-*/
-
 { config, pkgs, ... }:
 
 {
@@ -11,6 +6,8 @@ sudo nixos-rebuild switch --upgrade
             ./hardware-configuration.nix
         ];
 
+    boot.kernelPackages = pkgs.linuxPackages_zen;
+    
     boot.loader = {
         efi.canTouchEfiVariables = true;
         grub = {
@@ -71,7 +68,6 @@ sudo nixos-rebuild switch --upgrade
         prismlauncher
         git
         unityhub
-        spotatui
         audacity
         vscodium
         wootility
@@ -111,6 +107,8 @@ sudo nixos-rebuild switch --upgrade
         fsType = "ext4";
         options = ["nofail"];
     };
+    
+    hardware.wooting.enable = true;
     
     # Adapted from https://nixos.wiki/wiki/Nvidia
     
