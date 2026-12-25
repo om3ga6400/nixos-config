@@ -71,6 +71,8 @@
         audacity
         vscodium
         wootility
+        qbittorrent
+        quickshell
     ];
     
     fonts.packages = with pkgs; [
