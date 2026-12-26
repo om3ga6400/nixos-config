@@ -6,7 +6,7 @@
             ./hardware-configuration.nix
         ];
 
-    boot.kernelPackages = pkgs.linuxPackages_zen;
+    boot.kernelPackages = pkgs.linuxPackages_latest;
     
     boot.loader = {
         efi.canTouchEfiVariables = true;
@@ -73,6 +73,7 @@
         wootility
         qbittorrent
         quickshell
+        _7zz
     ];
     
     fonts.packages = with pkgs; [
