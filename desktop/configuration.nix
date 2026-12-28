@@ -96,6 +96,7 @@
 
     services.udisks2.enable = true;
     services.flatpak.enable = true;
+    services.bootvine.enable = true;
 
     services.displayManager.dux-greeter = {
         enable = true;
