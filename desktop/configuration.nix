@@ -16,6 +16,12 @@
             devices = ["nodev"];
         };
     };
+    
+    console = {
+        earlySetup = true;
+        font = "ter-v22n";
+        packages = with pkgs; [terminus_font];
+    };
 
     networking.hostName = "NixOS";
 
