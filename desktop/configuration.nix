@@ -79,7 +79,7 @@
         wootility
         qbittorrent
         quickshell
-        _7zz
+        p7zip
     ];
     
     fonts.packages = with pkgs; [
@@ -115,7 +115,6 @@
     fileSystems."/mnt/hdd" = {
         device = "/dev/disk/by-uuid/a5732ef3-1f5d-4f79-ab77-aea3133b44d4";
         fsType = "ext4";
-        options = ["nofail"];
     };
     
     hardware.wooting.enable = true;
