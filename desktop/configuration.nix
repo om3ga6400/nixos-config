@@ -79,7 +79,7 @@
         wootility
         qbittorrent
         quickshell
-        p7zip
+        _7zz
     ];
     
     fonts.packages = with pkgs; [
@@ -109,6 +109,8 @@
         compositor.name = "niri";
         configHome = "/home/om3ga6400";
     };
+    
+    security.rtkit.enable = true;
     
     users.defaultUserShell = pkgs.fish;
     
