@@ -78,7 +78,6 @@
         vscodium
         wootility
         qbittorrent
-        quickshell
         _7zz
     ];
     
